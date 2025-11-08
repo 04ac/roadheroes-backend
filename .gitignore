@@ -1,3 +1,4 @@
 .env
 .venv/
 annotated_image.jpg
+__pycache__/
